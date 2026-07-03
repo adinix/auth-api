@@ -20,9 +20,9 @@ A small flask authentication REST API that stores users as JSON files on disk us
 `python run.py`
 
 ## API Endpoints
-- /api/v1/user/register - Post
-- /api/v1/user/login - Post
-- /api/v1/user/profile - Post
+- /api/v1/user/register - POST
+- /api/v1/user/login - POST
+- /api/v1/user/profile - GET
 
 ## Example
 ### User regitration<br>
